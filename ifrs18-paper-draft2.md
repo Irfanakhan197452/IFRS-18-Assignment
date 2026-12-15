@@ -1,7 +1,7 @@
 # IFRS 18 Transition Paper — Saher Distributors Limited
 
 **To:** Chief Financial Officer, Saher Distributors Limited
-**Status:** Draft 2 – For Review (revised after second review; not for submission)
+**Status:** Draft 2 – For Review (not for submission)
 **Date:** 15 December 2026
 **Currency:** Rs million unless stated
 
@@ -65,7 +65,7 @@ ICAP recommends standards and SECP decides on notification (IFRS Foundation, Pak
 | Q1 FY2028 interim | Quarter to 30 Sep 2027 | First IFRS 18 interim (C4–C5) | [R] |
 | FY2028 (first annual) | Year to 30 Jun 2028 | Full IFRS 18, with C3 reconciliation | [R] |
 
-The year starting 1 July 2027 is Saher's first period beginning on or after 1 January 2027 (IFRS 18.C1; S.R.O. 2444) **[J]**. The half-year to 31 December 2026 falls in the comparative year, so FY2027 data must already be captured by IFRS 18 category.
+The year starting 1 July 2027 is Saher's first in-scope period (IFRS 18.C1; S.R.O. 2444) **[J]**, so FY2027 data must already be captured by IFRS 18 category.
 
 ---
 
@@ -107,7 +107,7 @@ All investing and financing classifications assume **Saher has no specified main
 | In May 2026 the IASB deferred its decision and began exploring an amendment for Pillar Two "covered taxes" | Same, paras 2, 19, pp. 1, 7 | [F] |
 | A statutory employee profit-sharing arrangement calculated using tax law is within IAS 19, and is not accounted for by analogy to IAS 12 | IFRIC agenda decision, *IFRIC Update* November 2010 (IAS 19) | [F] |
 | Profit-sharing and bonus payments are employee benefits, recognised when a legal or constructive obligation exists | IAS 19.9(c), 19.19 | [R] |
-| The Supreme Court of Pakistan held that WWF contributions lack the distinguishing features of a tax and have the specific-purpose character of a fee | Supreme Court, Civil Appeals 1049–1055 of 2011 (*WWF v East Pakistan Chrome Tannery*), paras 22–23, as reproduced in Sindh High Court order, C.P. D-1250 of 2013, 19 December 2016, para 2 | [F] |
+| The Supreme Court of Pakistan held that WWF contributions lack the distinguishing features of a tax and have the specific-purpose character of a fee | *WWF v East Pakistan Chrome Tannery*, PLD 2017 SC 28, paras 22–23, reproduced in Sindh High Court C.P. D-1250 of 2013 (19 Dec 2016), para 2 | [F] |
 | ICAP describes WWF and WPPF as levies under their own statutes, outside its IAS 12 minimum and final tax guidance | ICAP ASB, *IAS 12 Application Guidance on Minimum Taxes and Final Taxes* (May 2024), para E2, p. 9 | [F] |
 | ICAP's illustrative statements for public interest companies present WWF and WPPF within other operating expenses | ICAP, *Illustrative Financial Statements for PICs*, note 36; cash-flow cross-reference p. 35 | [F] |
 
@@ -170,7 +170,7 @@ Saher may continue presenting expenses by function and must keep cost of sales a
 
 ## 9. Aggregation and Disaggregation
 
-Items are grouped by shared characteristics and separated where characteristics differ. Material information is disaggregated in the statements or notes (IFRS 18.41–42), and labels must faithfully represent the items (IFRS 18.43) **[R]**. Proposed notes **[J]**:
+Items with dissimilar characteristics and material information are disaggregated in the statements or notes (IFRS 18.41–42), and labels must faithfully represent the items (IFRS 18.43) **[R]**. Proposed notes **[J]**:
 
 - Other operating income (130): scrap sales 100, disposal gain 30.
 - Other operating expenses (95): WPPF and WWF 70, split by scheme once the data is available; exchange loss 25.
@@ -262,16 +262,18 @@ The minimum required EBITDA is 4 × 410 = 1,640. If the covenant uses frozen GAA
 
 ## 14. CFO Recommendations (Prioritised)
 
-| # | Action | Timing |
-|---|---|---|
-| 1 | Obtain the loan agreement; confirm EBITDA, finance costs and the frozen-GAAP position; negotiate amendments if needed | Jan–Mar 2027 |
-| 2 | Map the ledger to IFRS 18 categories and capture FY2027 data from 1 July 2026 | Immediately |
-| 3 | Confirm IAS 36 impairments (X) and separate WPPF from WWF | Before FY2027 half-year results |
-| 4 | Build functional allocations for the IFRS 18.83 note | By 30 Jun 2027 |
-| 5 | Document approved judgements J1–J7 for the auditor | Q3 FY2027 |
-| 6 | Redefine EBITDA under 118(b); decide on keeping adjusted PAT and its tax-effect method | Before FY2027 results |
-| 7 | Update the IAS 7 template; dry-run the Q1 FY2028 interim report with C4–C5 reconciliations | By 30 Jun 2027 |
-| 8 | Monitor the IASB non-income tax project and ICAP/SECP guidance | Ongoing |
+Owners are proposed roles **[J]**; no organisation chart was supplied.
+
+| # | Action | Owner | Timing |
+|---|---|---|---|
+| 1 | **Lender strategy:** obtain the loan agreement and model cover under both bases (§12). If the covenant follows reported figures, seek a frozen-GAAP clause or a 118(b)-based definition before reporting under IFRS 18 | Treasurer | Jan–Mar 2027 |
+| 2 | Map the ledger to IFRS 18 categories; capture FY2027 data from 1 July 2026 | Financial Controller | Immediately |
+| 3 | Quantify IAS 36 impairments (X); record WPPF and WWF separately | Financial Controller | Before FY2027 half-year results |
+| 4 | Build functional allocations for the IFRS 18.83 note | Cost accounting / ERP lead | By 30 Jun 2027 |
+| 5 | Document approved judgements J1–J7; agree them with the auditor | CFO; Audit Committee | Q3 FY2027 |
+| 6 | Redefine EBITDA under 118(b); confirm the adjusted PAT publication channel | CFO; Investor Relations | Before FY2027 results |
+| 7 | Update the IAS 7 template; dry-run Q1 FY2028 interims with C4–C5 reconciliations | Financial Controller | By 30 Jun 2027 |
+| 8 | Monitor the IASB non-income tax project and ICAP/SECP guidance | Technical accounting | Ongoing |
 
 ---
 
@@ -305,7 +307,7 @@ No figures have been assumed for missing information. Each gap is shown as not p
 8. ICAP. *Reports of the Boards 2025*, pp. 162–163: https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
 9. ICAP Accounting Standards Board (May 2024). *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, para E2, p. 9: http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf
 10. ICAP. *Illustrative Financial Statements for Public Interest Companies* (IFRSs notified as at 30 June 2020), note 36, p. 35: http://www.icap.net.pk/files/pdf/acguidancetools/IllustrativeFinancialstatementsforPublicInterestcompanies.pdf
-11. Sindh High Court, C.P. D-1250 of 2013, order of 19 December 2016, para 2, reproducing paras 22–23 of the Supreme Court of Pakistan judgment in Civil Appeals 1049–1055 of 2011: https://caselaw.shc.gov.pk/caselaw/view-file/MTA5OTk0Y2Ztcy1kYzgz
+11. Sindh High Court, C.P. D-1250 of 2013, order of 19 December 2016, para 2, reproducing paras 22–23 of the Supreme Court judgment in Civil Appeals 1049–1055 of 2011, reported as PLD 2017 SC 28 (citation per Lahore High Court judgment database: https://data.lhc.gov.pk/dynamic/approved_judgments_result_new.php?year=): https://caselaw.shc.gov.pk/caselaw/view-file/MTA5OTk0Y2Ztcy1kYzgz
 
 ---
 
@@ -316,11 +318,11 @@ No figures have been assumed for missing information. Each gap is shown as not p
 | Gazette publication, signatory and page reference of S.R.O. 2444(I)/2025; whether it permits early application | Not located; SECP-hosted PDF used |
 | ICAP's formal recommendation letter to SECP | Not located; *Reports of the Boards 2025* used |
 | Page numbers of IFRS 18, IAS 7 and IAS 34 in the EU Official Journal PDF | PDF not retrievable; paragraph numbers verified from the HTML text |
-| Supreme Court WWF judgment (original) | Paras 22–23 verified only as reproduced by the Sindh High Court |
+| Supreme Court WWF judgment (original text) | Not available online; paras 22–23 verified as reproduced by the Sindh High Court |
 | Exact wording of ICAP illustrative note 36 | The note's content was not retrieved |
 | IASB decision on non-income taxes after June 2026 | Not confirmed |
 | Company data | Not supplied; see §15 |
 
 ---
 
-**Word count:** 2,569 words in the body (title to section 15); 2,968 words including References and Could Not Verify.
+**Word count:** 2,579 words in the body (title to section 15); 2,995 words including References and Could Not Verify.
