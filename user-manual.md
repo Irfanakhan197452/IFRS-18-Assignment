@@ -1,6 +1,6 @@
 # IFRS 18 Transition User Manual — Saher Distributors Limited
 
-**Version:** Draft 2 – For Review
+**Version:** Draft 3 – For Review
 **Date:** 16 December 2026
 **Prepared for:** Finance team, Saher Distributors Limited
 **Basis:** Approved *IFRS 18 Transition Paper* (final, 15 December 2026)
@@ -24,7 +24,7 @@ Each key statement is tagged:
 
 "IFRS 18.53" means IFRS 18, paragraph 53. Other documents are cited by page or paragraph.
 
-**Changes from Draft 1:** filing deadlines added (§9.3); step numbering, citations and tags corrected (§2, §5.1, §9.1); the 1,965 MPM status clarified (§7.2); gaps register linked to specific tasks (§12).
+**Changes in Draft 3:** IASB Exposure Draft ED/2026/2 on tax charges added and assessed for WWF (§5.5); income taxes category now cited to IFRS 18.67 (§5.1); MPM note template added (§7.2); checklist, register, glossary and sources updated. Draft 2 added filing deadlines (§9.3) and corrected tags and citations.
 
 **Important:** All worked figures use the FY2026 statements supplied in the brief. They are **illustrations of the method**. The actual transition reconciliation will use FY2027 figures, which are not yet available **[F]**.
 
@@ -105,7 +105,7 @@ The owners below are **proposed roles**; Saher's organisation chart was not supp
 | T5 | Before FY2027 results | Redefine EBITDA under IFRS 18.118(b); confirm the adjusted PAT publication channel | CFO; Investor Relations | [J] |
 | T6 | By 30 Jun 2027 | Build functional allocations for the IFRS 18.83 note | Cost accounting / ERP lead | [J] |
 | T7 | By 30 Jun 2027 | Update the IAS 7 template; dry-run the Q1 FY2028 interim pack | Financial Controller | [J] |
-| T8 | Ongoing | Monitor the IASB non-income tax project and ICAP/SECP guidance | Technical accounting | [J] |
+| T8 | By 9 Apr 2027, then ongoing | Assess WWF legislation against ED/2026/2; decide whether to comment; monitor ICAP/SECP guidance | Technical accounting | [J] |
 
 ---
 
@@ -116,7 +116,7 @@ The owners below are **proposed roles**; Saher's organisation chart was not supp
 Apply these steps to every income and expense account **[R/J]**:
 
 1. **Main business activity check.** Saher has no specified main business activity of investing in assets or providing financing to customers (IFRS 18.49; J1, approved). Steps 2–6 assume this.
-2. **Income taxes.** Income taxes form their own category (IFRS 18.47). Non-income tax charges cannot be presented there (IASB Agenda Paper 12, June 2026, paras 6–7, 11, pp. 3–4).
+2. **Income taxes.** The income taxes category holds tax expense or income recognised under IAS 12, with related exchange differences (IFRS 18.67). Other tax charges are not classified there under the current standard (IASB Agenda Paper 12, June 2026, paras 6–7, 11, pp. 3–4). A proposed amendment is covered in §5.5.
 3. **Investing.** Income and expenses from associates and joint ventures, cash and cash equivalents, and assets that generate a return individually and largely independently of Saher's other resources (IFRS 18.53–54).
 4. **Financing.** Income and expenses from liabilities that only raise finance, and interest identified on other liabilities (IFRS 18.59–61).
 5. **Operating.** Everything else is operating (IFRS 18.52), including items outside the main business activities (IFRS 18.B42).
@@ -160,6 +160,25 @@ WPPF and WWF are currently reported as one amount (70). Separate amounts were no
 ### 5.4 New accounts and changes
 
 When a new ledger account is opened, the Financial Controller assigns its category using §5.1 and records the basis. Any account that does not fit the table is referred to Technical accounting before posting **[J]**.
+
+### 5.5 Development after the Paper: Exposure Draft ED/2026/2
+
+| Item | Position | Source | Tag |
+|---|---|---|---|
+| Proposal | Classify in the income taxes category tax charges imposed by a government as a direct substitute for income taxes, only where legislation specifies that an entity pays either an income tax or that charge | ED/2026/2, paras 67A–67B, p. 9 | [F] |
+| Presentation | A separate line item, with disclosure of the nature, amount and basis of calculation | ED/2026/2, p. 9; IASB project page | [F] |
+| Out of scope | Charges paid in addition to income tax (Examples V-4 and V-5) | ED/2026/2, p. 17 | [F] |
+| Comment deadline | 9 April 2027 | ED/2026/2, cover | [F] |
+| Effective date | Not yet proposed; early application would be permitted | ED/2026/2, pp. 13, 31 | [F] |
+| Interpretations Committee view | Non-IAS 12 charges cannot be classified in the income taxes category; the matter was referred to the IASB rather than the agenda decision being published as final | ED/2026/2, p. 23, BC1–BC4 | [F] |
+
+**Effect on Saher [J]:**
+
+- **WPPF** is an employee benefit (§5.3), not a tax charge, so the proposal does not affect it.
+- **WWF** stays in operating under the current standard. It would move only if the WWF legislation lets Saher pay WWF *instead of* income tax. The legislation has not been reviewed against this test **[GAP]**.
+- The proposal is not part of the standard Saher must apply. No change to the §5.2 mapping is made until an amendment is issued.
+
+The approved Paper predates the Exposure Draft; its §6.4 references the IASB's May 2026 decision to explore an amendment.
 
 ---
 
@@ -256,6 +275,10 @@ The brief confirms these amounts sit within functional expenses but gives no all
 - a reconciliation to the most directly comparable subtotal listed in IFRS 18.118 or required by IFRS;
 - the income tax effect and non-controlling interest effect of each reconciling item;
 - how the tax effect was determined (IFRS 18.B141).
+
+**Note opening template [J]** (wording drafted for Saher, to be adapted):
+
+> *"The measures in this note are management-defined performance measures. They reflect management's view of an aspect of Saher's financial performance and may not be comparable with similarly titled measures of other entities."*
 
 **Saher's measures:**
 
@@ -409,7 +432,8 @@ Deadlines are calculated from the statutory periods. Each FY2027 comparative per
 | ☐ | Q1 FY2028 interim dry run with C4–C5 reconciliations | §9 | Financial Controller | By 30 Jun 2027 |
 | ☐ | C4–C5 approach agreed with auditor | §9.3 | CFO | By 30 Sep 2027 |
 | ☐ | Scrap sales reviewed for IFRS 15 revenue presentation | §5.3 | Technical accounting | By 30 Jun 2027 |
-| ☐ | IASB non-income tax project and ICAP/SECP guidance monitored | §5.3 | Technical accounting | Ongoing |
+| ☐ | WWF legislation assessed against ED/2026/2; comment decision taken | §5.5 | Technical accounting | By 9 Apr 2027 |
+| ☐ | Final IASB amendment and ICAP/SECP guidance monitored | §5.5 | Technical accounting | Ongoing |
 | ☐ | FY2027 C3 reconciliation prepared and reviewed | §6.6 | Financial Controller; CFO | FY2028 annual close |
 
 ---
@@ -430,6 +454,7 @@ No figures have been assumed for missing information.
 | 8 | Total cash flows | Full IAS 7 statement not prepared | T7 |
 | 9 | FY2027 annual and quarterly figures | C3 and C5 reconciliations shown as templates only | T1 |
 | 10 | Organisation chart | Owners are proposed roles | CFO |
+| 11 | WWF legislation (substitute test) | ED/2026/2 effect on WWF not concluded | T8 |
 
 **Assumptions carried from the approved Paper:** no specified main business activity (J1); no discontinued operations or non-controlling interests (none in the brief); no early application **[J]**.
 
@@ -452,13 +477,15 @@ No figures have been assumed for missing information.
 | **C3 reconciliation** | Line-by-line reconciliation of the comparative year from IAS 1 to IFRS 18 |
 | **Frozen GAAP** | A loan clause measuring covenants under the accounting rules in force when the loan was signed |
 | **WPPF / WWF** | Workers' Profit Participation Fund / Workers' Welfare Fund |
+| **Direct substitute for income taxes** | Proposed test in ED/2026/2: a tax charge paid instead of income tax, as legislation specifies |
+| **Limited scope review** | Auditor's review of half-year statements under s. 237 (SECP guidance) |
 | **X / T** | Placeholders for IAS 36 impairments and the tax effect; not supplied |
 
 ---
 
 ## References
 
-1. IASB (2024). *IFRS 18 Presentation and Disclosure in Financial Statements*, paras 5, 41–43, 47, 49, 52–54, 59–61, 69–70, 75, 82–83, 117–120, 122–123, B42, B65, B116, B119, B124, B141, C1–C6. Verified in the Annex to Commission Regulation (EU) 2026/338 of 13 February 2026, OJ 16.2.2026: https://eur-lex.europa.eu/eli/reg/2026/338/oj
+1. IASB (2024). *IFRS 18 Presentation and Disclosure in Financial Statements*, paras 5, 41–43, 47, 49, 52–54, 59–61, 67, 69–70, 75, 82–83, 117–120, 122–123, B42, B65, B116, B119, B124, B141, C1–C6. Verified in the Annex to Commission Regulation (EU) 2026/338 of 13 February 2026, OJ 16.2.2026: https://eur-lex.europa.eu/eli/reg/2026/338/oj
 2. IASB. *IAS 7*, paras 18(b), 31, 33A, 34A, 64, and *IAS 34*, paras 10, 16A(m), as amended by IFRS 18. Same source as reference 1.
 3. IASB. *IAS 19 Employee Benefits*, paras 9(c), 19, with IFRIC agenda decision (November 2010), "Accounting for a statutory employee profit-sharing arrangement": https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias19.html
 4. IASB. *IAS 36 Impairment of Assets*, para 2(a): https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias36.html
@@ -469,7 +496,9 @@ No figures have been assumed for missing information.
 9. ICAP Accounting Standards Board (May 2024). *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, para E2, p. 9: http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf
 10. Sindh High Court, C.P. D-1250 of 2013, order of 19 December 2016, para 2, reproducing paras 22–23 of *WWF v East Pakistan Chrome Tannery*, PLD 2017 SC 28 (citation per Lahore High Court judgment database): https://caselaw.shc.gov.pk/caselaw/view-file/MTA5OTk0Y2Ztcy1kYzgz
 11. SECP. *Annual Financial Statements* and *Quarterly Financial Statements* guidance (Companies Act 2017, ss. 223, 233, 237): https://www.secp.gov.pk/company-formation/running-a-company/accounts/
-12. Saher Distributors Limited. *IFRS 18 Transition Paper* (final, 15 December 2026), file `ifrs18-paper.md`.
+12. IASB (December 2026). Exposure Draft ED/2026/2, *Presentation of Tax Charges that Substitute for Income Taxes—Proposed amendments to IFRS 18*, paras 67A–67B, Examples V-4–V-5, BC1–BC4, pp. 9, 13, 17, 23, 31: https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
+13. IFRS Foundation. Project page, *Exposure Draft and comment letters: Presentation of Tax Charges that Substitute for Income Taxes*: https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ed-cl-presentation-tax-charges-income-taxes/
+14. Saher Distributors Limited. *IFRS 18 Transition Paper* (final, 15 December 2026), file `ifrs18-paper.md`.
 
 ---
 
@@ -480,10 +509,11 @@ No figures have been assumed for missing information.
 | Gazette publication of S.R.O. 2444(I)/2025; whether it permits early application | Not located; SECP-hosted PDF used |
 | Page numbers of IFRS 18, IAS 7 and IAS 34 in the EU Official Journal PDF | PDF not retrievable; paragraph numbers verified from the HTML text |
 | Supreme Court WWF judgment (original text) | Not available online; paras 22–23 verified as reproduced by the Sindh High Court |
-| IASB decision on non-income taxes after June 2026 | Not confirmed |
+| Final IASB amendment on tax charges | ED/2026/2 is open for comment; no effective date or final wording yet |
+| WWF legislation | Not reviewed against the ED/2026/2 substitute test |
 | Companies Act 2017, ss. 223 and 237 (statute text) | Deadlines taken from SECP's guidance page; the Act's text was not checked directly |
 | Company data | Not supplied; see §12 |
 
 ---
 
-**Word count:** 3,569 words in the body (title to section 13); 3,968 words including References and Could Not Verify.
+**Word count:** 3,968 words in the body (title to section 13); 4,440 words including References and Could Not Verify.
