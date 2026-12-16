@@ -1,9 +1,9 @@
 # IFRS 18 Transition User Manual — Saher Distributors Limited
 
-**Version:** Draft 3 – For Review
+**Version:** Final – approved 16 December 2026
 **Date:** 16 December 2026
 **Prepared for:** Finance team, Saher Distributors Limited
-**Basis:** Approved *IFRS 18 Transition Paper* (final, 15 December 2026)
+**Basis:** *IFRS 18 Transition Paper*, Final – Revision 1 (approved 16 December 2026)
 **Currency:** Rs million unless stated
 
 ---
@@ -24,7 +24,7 @@ Each key statement is tagged:
 
 "IFRS 18.53" means IFRS 18, paragraph 53. Other documents are cited by page or paragraph.
 
-**Changes in Draft 3:** IASB Exposure Draft ED/2026/2 on tax charges added and assessed for WWF (§5.5); income taxes category now cited to IFRS 18.67 (§5.1); MPM note template added (§7.2); checklist, register, glossary and sources updated. Draft 2 added filing deadlines (§9.3) and corrected tags and citations.
+**Version history:** Draft 1 (15 Dec 2026); Draft 2 added filing deadlines and corrections; Draft 3 added IASB ED/2026/2 (§5.5) and the MPM note template; Final approved 16 Dec 2026.
 
 **Important:** All worked figures use the FY2026 statements supplied in the brief. They are **illustrations of the method**. The actual transition reconciliation will use FY2027 figures, which are not yet available **[F]**.
 
@@ -161,7 +161,7 @@ WPPF and WWF are currently reported as one amount (70). Separate amounts were no
 
 When a new ledger account is opened, the Financial Controller assigns its category using §5.1 and records the basis. Any account that does not fit the table is referred to Technical accounting before posting **[J]**.
 
-### 5.5 Development after the Paper: Exposure Draft ED/2026/2
+### 5.5 Proposed amendment: Exposure Draft ED/2026/2
 
 | Item | Position | Source | Tag |
 |---|---|---|---|
@@ -178,7 +178,7 @@ When a new ledger account is opened, the Financial Controller assigns its catego
 - **WWF** stays in operating under the current standard. It would move only if the WWF legislation lets Saher pay WWF *instead of* income tax. The legislation has not been reviewed against this test **[GAP]**.
 - The proposal is not part of the standard Saher must apply. No change to the §5.2 mapping is made until an amendment is issued.
 
-The approved Paper predates the Exposure Draft; its §6.4 references the IASB's May 2026 decision to explore an amendment.
+The final Paper (Revision 1, §6.5) reaches the same conclusions.
 
 ---
 
@@ -498,7 +498,7 @@ No figures have been assumed for missing information.
 11. SECP. *Annual Financial Statements* and *Quarterly Financial Statements* guidance (Companies Act 2017, ss. 223, 233, 237): https://www.secp.gov.pk/company-formation/running-a-company/accounts/
 12. IASB (December 2026). Exposure Draft ED/2026/2, *Presentation of Tax Charges that Substitute for Income Taxes—Proposed amendments to IFRS 18*, paras 67A–67B, Examples V-4–V-5, BC1–BC4, pp. 9, 13, 17, 23, 31: https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
 13. IFRS Foundation. Project page, *Exposure Draft and comment letters: Presentation of Tax Charges that Substitute for Income Taxes*: https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ed-cl-presentation-tax-charges-income-taxes/
-14. Saher Distributors Limited. *IFRS 18 Transition Paper* (final, 15 December 2026), file `ifrs18-paper.md`.
+14. Saher Distributors Limited. *IFRS 18 Transition Paper*, Final – Revision 1 (16 December 2026), file `ifrs18-paper.md`.
 
 ---
 
@@ -516,4 +516,4 @@ No figures have been assumed for missing information.
 
 ---
 
-**Word count:** 3,968 words in the body (title to section 13); 4,440 words including References and Could Not Verify.
+**Word count:** 3,942 words in the body (title to section 13); 4,416 words including References and Could Not Verify.
