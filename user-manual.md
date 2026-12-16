@@ -1,7 +1,7 @@
 # IFRS 18 Transition User Manual — Saher Distributors Limited
 
-**Version:** Draft 1 – For Review
-**Date:** 15 December 2026
+**Version:** Draft 2 – For Review
+**Date:** 16 December 2026
 **Prepared for:** Finance team, Saher Distributors Limited
 **Basis:** Approved *IFRS 18 Transition Paper* (final, 15 December 2026)
 **Currency:** Rs million unless stated
@@ -24,6 +24,8 @@ Each key statement is tagged:
 
 "IFRS 18.53" means IFRS 18, paragraph 53. Other documents are cited by page or paragraph.
 
+**Changes from Draft 1:** filing deadlines added (§9.3); step numbering, citations and tags corrected (§2, §5.1, §9.1); the 1,965 MPM status clarified (§7.2); gaps register linked to specific tasks (§12).
+
 **Important:** All worked figures use the FY2026 statements supplied in the brief. They are **illustrations of the method**. The actual transition reconciliation will use FY2027 figures, which are not yet available **[F]**.
 
 ---
@@ -43,7 +45,7 @@ The manual covers six areas:
 
 ### 1.2 Scope
 
-The manual applies to Saher's annual and quarterly financial statements from the year ending 30 June 2028, including restated comparatives **[R]**. IFRS 18 changes presentation and disclosure only; recognition and measurement are unchanged, so profit before tax and profit for the year do not move **[R/I]**.
+The manual applies to Saher's annual and quarterly financial statements from the year ending 30 June 2028, including restated comparatives **[R/J]**. IFRS 18 changes presentation and disclosure only; recognition and measurement are unchanged, so profit before tax and profit for the year do not move **[R/I]**.
 
 ---
 
@@ -58,7 +60,7 @@ The manual applies to Saher's annual and quarterly financial statements from the
 | Saher's year-end | 30 June; quarterly reports under IAS 34 | Brief | [F] |
 | First IFRS 18 annual period | Year ending 30 June 2028 | IFRS 18.C1 applied to Saher | [J] |
 | Comparative year | Year ending 30 June 2027 (began 1 July 2026) | IFRS 18.C2–C3 | [R] |
-| First IFRS 18 interim | Quarter ending 30 September 2027 | IFRS 18.C4–C5 | [R] |
+| First IFRS 18 interim | Quarter ending 30 September 2027 | IFRS 18.C4–C5 applied to Saher | [J] |
 | Main business activity | None specified (distributor) | Paper, J1 (approved) | [J] |
 
 ---
@@ -111,10 +113,10 @@ The owners below are **proposed roles**; Saher's organisation chart was not supp
 
 ### 5.1 Decision procedure
 
-Apply these steps to every income and expense account **[R]**:
+Apply these steps to every income and expense account **[R/J]**:
 
-1. **Main business activity check.** Saher has no specified main business activity of investing in assets or providing financing to customers (IFRS 18.49; J1, approved). Steps 2–5 assume this.
-2. **Income taxes.** Only income taxes within the scope of IAS 12 go to the income taxes category (IFRS 18.47). Non-income tax charges cannot be presented there (IASB Agenda Paper 12, June 2026, paras 6–7, 11, pp. 3–4).
+1. **Main business activity check.** Saher has no specified main business activity of investing in assets or providing financing to customers (IFRS 18.49; J1, approved). Steps 2–6 assume this.
+2. **Income taxes.** Income taxes form their own category (IFRS 18.47). Non-income tax charges cannot be presented there (IASB Agenda Paper 12, June 2026, paras 6–7, 11, pp. 3–4).
 3. **Investing.** Income and expenses from associates and joint ventures, cash and cash equivalents, and assets that generate a return individually and largely independently of Saher's other resources (IFRS 18.53–54).
 4. **Financing.** Income and expenses from liabilities that only raise finance, and interest identified on other liabilities (IFRS 18.59–61).
 5. **Operating.** Everything else is operating (IFRS 18.52), including items outside the main business activities (IFRS 18.B42).
@@ -261,7 +263,7 @@ The brief confirms these amounts sit within functional expenses but gives no all
 |---|---|---|---|
 | Current EBITDA (2,145) | Yes, if kept | Includes investing income of 180, so it is not the IFRS 18.118(b) subtotal | [J] |
 | Operating profit before D&A and IAS 36 impairments (1,965 + X) | No | Listed in IFRS 18.118(b) | [R] |
-| Operating profit + D&A only (1,965) | Only if X ≠ 0 | Equals the 118(b) subtotal only when X = 0 | [J] |
+| Operating profit + D&A only (1,965) | No if X = 0; yes if X ≠ 0 | Equals the 118(b) subtotal only when X = 0 | [J] |
 | Adjusted profit after tax (1,030 + T) | Yes, if published in writing | Meets IFRS 18.117 and B116; channel not confirmed | [J] |
 
 X = IAS 36 impairments in operating profit **[GAP]**. Inventory write-downs (45) are not IAS 36 items (IAS 36.2(a)) and are not added back **[R]**.
@@ -343,8 +345,7 @@ The indirect method will start at operating profit (illustratively 1,665) instea
 
 ### 9.1 Requirements in every interim report
 
-- IFRS 18.41–45 (aggregation) and 117–125 (MPMs) apply to condensed interim statements (IFRS 18.5) **[R]**.
-- In condensed statements, Saher applies IFRS 18.41–45 (IAS 34.10, as amended) **[R]**.
+- IFRS 18.41–45 (aggregation) and 117–125 (MPMs) apply to condensed interim statements (IFRS 18.5; IAS 34.10, as amended) **[R]**.
 - MPM disclosures are required in the explanatory notes (IAS 34.16A(m)) **[R]**.
 
 ### 9.2 First-year requirements (FY2028 quarters)
@@ -420,12 +421,12 @@ No figures have been assumed for missing information.
 | # | Missing item | Effect in this manual | Closed by |
 |---|---|---|---|
 | 1 | IAS 36 impairments (X) | EBITDA exemption and covenant cover conditional | T2 |
-| 2 | Tax rate (T) | MPM tax effects not determinable | Checklist |
+| 2 | Tax rate (T) | MPM tax effects not determinable | §11: tax rate task |
 | 3 | Adjusted PAT publication channel | MPM status conditional | T5 |
 | 4 | Loan agreement definitions | Covenant result unresolved | T3 |
 | 5 | Functional allocations; impairment losses | IFRS 18.83 note incomplete | T6 |
 | 6 | Separate WPPF and WWF amounts | Shown combined | T2 |
-| 7 | Nature of scrap sales | IFRS 15 presentation not assessed | Checklist |
+| 7 | Nature of scrap sales | IFRS 15 presentation not assessed | §11: scrap sales review |
 | 8 | Total cash flows | Full IAS 7 statement not prepared | T7 |
 | 9 | FY2027 annual and quarterly figures | C3 and C5 reconciliations shown as templates only | T1 |
 | 10 | Organisation chart | Owners are proposed roles | CFO |
@@ -485,4 +486,4 @@ No figures have been assumed for missing information.
 
 ---
 
-**Word count:** 3,543 words in the body (title to section 13); 3,942 words including References and Could Not Verify.
+**Word count:** 3,569 words in the body (title to section 13); 3,968 words including References and Could Not Verify.
